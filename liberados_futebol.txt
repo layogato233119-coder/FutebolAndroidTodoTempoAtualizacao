@@ -1,0 +1,3 @@
+# Lista publica de liberados do Futebol Android Todo Tempo Acessivel
+# Formato: FUT-XXXX-XXXX-XXXX|0 liberado ou FUT-XXXX-XXXX-XXXX|1 bloqueado
+# Sem nomes das pessoas.
